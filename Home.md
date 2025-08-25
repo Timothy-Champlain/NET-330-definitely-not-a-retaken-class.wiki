@@ -2,3 +2,4 @@
 ## Labs
 *[[outline]]
 
+*[[information I should know]]
