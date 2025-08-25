@@ -1,4 +1,4 @@
-1. How to reset a Cisco Router Password. [https://www.cisco.com/c/en/us/support/docs/routers/1700-series-modular-access-routers/22187-pswdrec-1700.htmlLinks to an external site.](https://www.cisco.com/c/en/us/support/docs/routers/1700-series-modular-access-routers/22187-pswdrec-1700.html)
+1. [How to reset a Cisco Router Password](https://www.cisco.com/c/en/us/support/docs/routers/1700-series-modular-access-routers/22187-pswdrec-1700.html)
 Have Putty or some other terminal program running on port connected to the router console cable
 As router starts to boot send a break signal (Ctrl-Break on Putty)
 This should put the router in ROMMON mode. 
