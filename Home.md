@@ -4,6 +4,6 @@
 
 *[[information I should know]]
 
-*[[Lab 1-1]] Simple Network Hardware Lab
+*[[Lab 1.1]] Simple Network Hardware Lab
 
-*[[Lab 1-3]] Packet Tracer Review
+*[[Lab 1.3]] Packet Tracer Review
