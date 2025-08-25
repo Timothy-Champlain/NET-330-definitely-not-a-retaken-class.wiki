@@ -1,4 +1,4 @@
-# Timothy's NET-150 Tech Journal
+# Timothy's NET-330 Tech Journal
 ## Labs
 *[[outline]]
 
