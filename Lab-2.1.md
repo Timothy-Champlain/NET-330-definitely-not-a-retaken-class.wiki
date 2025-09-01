@@ -5,6 +5,8 @@
 
 (config-if-range)switchport access vlan x (defines the vlan for all ports in the range)
 
+----------
+
 (config)ip routing (turns on routing on multilayer switches)
 
 (config)interface vlan 100 (brings you into vlan interface config mode)
