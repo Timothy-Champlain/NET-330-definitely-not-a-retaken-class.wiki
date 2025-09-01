@@ -18,3 +18,5 @@ Then, under session, select serial and change the COM port to the same port from
 
 5. On the PCs:
 * Plug the USB Thumbdrive into the PC while powered down
+
+(I didn't finish writing everything out but we got it to work)
