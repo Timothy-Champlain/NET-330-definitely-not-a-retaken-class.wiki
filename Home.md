@@ -9,3 +9,5 @@
 *[[Lab 1.3]] Packet Tracer Review
 
 *[[Lab 2.1]] Subnet Design
+
+*[[Lab 4.1]] Small Enterprise Class Lab
