@@ -13,6 +13,6 @@ Using the [table](https://docs.google.com/spreadsheets/d/1ipcAlmikb52RIboiRvoTUT
 
 (config)interface vlan 100 (brings you into vlan interface config mode)
 
-(config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)
+(config-if)ip address 10.11.11.1 255.255.255.0 (set the ip address of 10.11.11.1 for vlan 100 on a routing switch)
 
 NOTE: This only needs to be set on the router-switch acting as the gateway for the vlan
