@@ -1,1 +1,1 @@
-Configure DHCP Helper Address: `interface vlan [number]` `ip helper-address 10.11.10.2`
+Configure DHCP Helper Address: `conf t` `interface vlan [number]` `ip helper-address 10.11.10.2`
