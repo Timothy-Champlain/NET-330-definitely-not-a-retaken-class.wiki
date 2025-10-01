@@ -13,3 +13,5 @@
 *[[Lab 3.3]] DHCP Server in Packet Tracer
 
 *[[Lab 4.1]] Small Enterprise Class Lab
+
+*[[Lab 6.1]] NAT Configuration
