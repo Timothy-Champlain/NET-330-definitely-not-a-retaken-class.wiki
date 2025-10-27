@@ -15,3 +15,5 @@
 *[[Lab 4.1]] Small Enterprise Class Lab
 
 *[[Lab 6.1]] NAT Configuration
+
+*[[Lab 8.1B]] OSPF Packet Tracer
