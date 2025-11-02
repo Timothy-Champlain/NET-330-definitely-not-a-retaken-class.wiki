@@ -1,5 +1,5 @@
 ## OSPF commands:
-- Create an OSPF instance on the router with `router ospf instance 1`
+- Create an OSPF instance on the router with `router ospf 1`
 - Set a network on the instance with `network [network address] [subnet mask] area 0`
 - Put all the networks (that are on the router) on the same OSPF instance and the same area
 - Delete a network from the OSPF instance with `no network [network address] [subnet mask] area [area number]`
