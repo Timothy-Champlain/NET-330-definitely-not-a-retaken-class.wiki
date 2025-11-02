@@ -17,3 +17,5 @@
 *[[Lab 6.1]] NAT Configuration
 
 *[[Lab 8.1B]] OSPF Packet Tracer
+
+*[[Lab 9.2]] Build a Network Part 2
