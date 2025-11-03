@@ -1,1 +1,1 @@
-To make an access control List: `enable` `conf t` `ip access-list standard [name]` `deny [IP] [Wildcard Mask]` (see [Lab 8.2](https://github.com/Timothy-Champlain/NET-330-definitely-not-a-retaken-class/wiki/Lab-8.1B))
+To make an access control List: `enable` `conf t` `ip access-list standard [name]` `deny [IP] [Wildcard Mask]` (see [Lab 8.2](https://github.com/Timothy-Champlain/NET-330-definitely-not-a-retaken-class/wiki/Lab-8.1B)) `permit any`
