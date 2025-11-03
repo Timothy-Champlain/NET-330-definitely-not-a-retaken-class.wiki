@@ -1,1 +1,3 @@
 To make an Access Control List (in this example it denies one network and permits all other traffic): `enable` `conf t` `ip access-list standard [ACL name]` `deny [IP] [Wildcard Mask]` (see [Lab 8.2](https://github.com/Timothy-Champlain/NET-330-definitely-not-a-retaken-class/wiki/Lab-8.1B)) `permit any` `exit` now to apply it to an interface, `interface [interface name e.g. Serial0/0/0]` `ip access-group [ACL name] in` `exit`
+
+Extended Access Control List is done with `enable` `conf t` `ip access-list Extended [ACL name]` `deny ip [ Source IP] [Source Wildcard Mask] [Destination IP] [Destination Wildcard Mask]` `permit any` `exit` now to apply it to an interface, `interface [interface name e.g. Serial0/0/0]` `ip access-group [ACL name] in` `exit`
