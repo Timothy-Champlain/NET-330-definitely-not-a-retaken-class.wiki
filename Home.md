@@ -23,3 +23,5 @@
 *[[Lab 11.1]] Cisco Access Control List Lab
 
 *[[Lab 13.1]] IPSEC
+
+*[[Lab 14.1]] HAProxy Load Balancing
